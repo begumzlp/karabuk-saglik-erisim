@@ -1,0 +1,6 @@
+cache/
+__pycache__/
+*.tif
+*.yedek
+*_egimsiz.py
+05_RAPOR_EGIMSIZ/
